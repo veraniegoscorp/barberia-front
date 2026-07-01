@@ -1,0 +1,9 @@
+OpenJS.NodeJS.LTS
+#luego de instalar reiniciar el vs code y ejecutar
+pnpm create vite@latest "nombre-landing" -- -- template react
+
+#para poder hacer las paginas extras
+pnpm.cmd add react-router-dom
+
+#para iniciar el server
+pnpm.cmd dev

@@ -1,0 +1,13 @@
+body {
+  background-image: url('./assets/images/Gemini_Generated_Image_7ndu7g7ndu7g7ndu.png'); 
+  
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;  
+  background-attachment: fixed;
+  background-color: #0b1a20; 
+  z-index: -1;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}

@@ -1,0 +1,111 @@
+.footer-container {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 20px 20px 20px;
+  border-top: 3px solid #bc9654; /* Línea dorada superior */
+  font-family: sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Distribución en horizontal para pantallas grandes (PC / 1920px) */
+@media (min-width: 768px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  
+  .footer-info, .footer-acordeon {
+    flex: 1;
+  }
+}
+
+.footer-info h2 {
+  color: #bc9654;
+  margin-bottom: 15px;
+}
+
+.footer-info p {
+  margin: 8px 0;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+/* Estilos del Acordeón */
+.footer-acordeon {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 450px;
+}
+
+.acordeon-btn {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #bc9654;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: left;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+.acordeon-btn:hover {
+  background-color: #333;
+}
+
+.acordeon-content {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-top: none;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-radius: 0 0 4px 4px;
+}
+
+.resena-card {
+  border-bottom: 1px solid #222;
+  padding-bottom: 8px;
+}
+
+.resena-card:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.resena-card p {
+  font-size: 0.9rem;
+  color: #ddd;
+  margin: 0 0 5px 0;
+  font-style: italic;
+}
+
+.resena-card span {
+  font-size: 0.8rem;
+  color: #bc9654;
+  display: block;
+  text-align: right;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #222;
+  font-size: 0.85rem;
+  color: #666;
+}

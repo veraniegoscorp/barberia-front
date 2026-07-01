@@ -1,0 +1,50 @@
+/* Título de Servicios centrado y estilizado */
+.body{
+    background-color: rgba(0, 0, 0, 0.8);;
+}
+.servicios-titulo {
+  color: #bc9654;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+/* Forzamos a que la fila de Bootstrap se comporte horizontalmente */
+.servicios-row-fix {
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 20px !important;
+  flex-wrap: wrap !important; /* Mantiene la responsividad en celulares */
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Diseño de la tarjeta individual */
+.servicio-card {
+  background: #222;
+  border: 2px solid #bc9654;
+  padding: 25px;
+  border-radius: 8px;
+  color: #fff;
+  width: 220px; /* Tamaño fijo ideal para que entren de lado cómodamente */
+  text-align: center;
+  transition: transform 0.2s ease;
+
+}
+
+.servicio-card:hover {
+  transform: scale(1.05);
+}
+
+.precio {
+  color: #bc9654;
+  font-weight: bold;
+  font-size: 1.3rem;
+  margin-top: 10px;
+  margin-bottom: 0;
+}

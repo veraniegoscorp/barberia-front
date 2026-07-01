@@ -1,0 +1,72 @@
+.galeria-section {
+  background-color: #1a1a1a; /* Fondo oscuro que combina con el Hero */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.galeria-titulo {
+  color: #bc9654; /* Dorado institucional */
+  font-family: 'Arial', sans-serif;
+  font-size: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+/* El truco de CSS Grid responsivo automático */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.galeria-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid #333;
+  aspect-ratio: 1 / 1; /* Hace que las fotos sean perfectamente cuadradas */
+  cursor: pointer;
+}
+
+.galeria-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Efecto hover: Al pasar el mouse, la foto se agranda un poquito */
+.galeria-item:hover .galeria-img {
+  transform: scale(1.1);
+}
+
+/* Capa oscura encima de la foto con el nombre del corte */
+.galeria-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.galeria-item:hover .galeria-overlay {
+  opacity: 1;
+}
+
+.galeria-overlay h3 {
+  color: #bc9654;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #bc9654;
+  padding-bottom: 5px;
+}
