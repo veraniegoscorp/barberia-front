@@ -1,148 +1,42 @@
 .hero-container {
-  position: relative;
-  width: 100%;
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  
 
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.75)), url('/fondo-barberia.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background-color: #1a1a1aa4;
 }
 
-.hero-content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 0 20px;
-  max-width: 800px;
+.img-fluid {
+  filter: drop-shadow(0px 8px 20px rgba(0, 0, 0, 0.9));
 }
 
-.hero-title-img {
-  width: 100%;
-  max-width: 550px;
-  height: auto;
-  margin-bottom: 20px;
-  filter: drop-shadow(0px 4px 15px rgba(0, 0, 0, 0.8));
+.btn-dorado {
+  background-color: #bc9654;
+  color: #000000;
+  border: 2px solid #bc9654;
+  transition: all 0.2s ease-in-out;
 }
 
-.hero-content p {
-  font-family: 'Arial', sans-serif;
-  font-size: 1.25rem;
-  color: #e0e0e0;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-bottom: 30px;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
-}
-
-.hero-content button {
-  background-color: #bc9654; 
-  color: #111;
-  font-size: 1rem;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  padding: 12px 36px;
-  border: 2px solid transparent;
-  border-radius: 4px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.hero-content button:hover {
+.btn-dorado:hover {
   background-color: transparent;
   color: #bc9654;
   border-color: #bc9654;
   transform: translateY(-2px);
 }
 
-/* Estilos para el Modal */
+
 .modal-overlay {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.8);
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
   display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 2000; /* Asegura que se vea por encima de todo */
+  z-index: 99999;
 }
 
-.modal-content {
-  background: #1a1a1a;
-  border: 2px solid #bc9654;
-  padding: 30px;
-  border-radius: 8px;
-  text-align: center;
-  width: 90%;
-  max-width: 400px;
-  color: #fff;
-}
 
-.modal-content h2 {
-  color: #bc9654;
-  margin-bottom: 10px;
-}
-
-.modal-content input {
-  width: 100%;
-  padding: 10px;
-  margin: 15px 0 5px 0;
-  background: #333;
-  border: 1px solid #666;
-  color: #fff;
-  border-radius: 4px;
-}
-
-.error-msg {
-  color: #ff4a4a;
-  font-size: 0.85rem;
-  display: block;
-  margin-bottom: 15px;
-  text-align: left;
-}
-
-.modal-actions {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  margin-top: 15px;
-}
-
-.btn-confirmar {
-  background: #bc9654 !important;
-  color: #000 !important;
-  padding: 10px 20px !important;
-}
-
-.btn-cancelar {
-  background: #333 !important;
-  color: #fff !important;
-  padding: 10px 20px !important;
-}
-
-.modal-content input {
-  width: 100%;
-  padding: 10px;
-  margin: 10px 0;
-  background: #333;
-  border: 1px solid #bc9654; /* Borde dorado para que combine */
-  color: #fff;
-  border-radius: 4px;
-  font-family: 'Arial', sans-serif;
-  box-sizing: border-box;
-}
-
-/* Estilo para que el icono del calendario nativo se aclare en modo oscuro */
-.modal-content input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+.bg-dark input[type="datetime-local"]::-webkit-calendar-picker-indicator {
   filter: invert(1);
   cursor: pointer;
 }

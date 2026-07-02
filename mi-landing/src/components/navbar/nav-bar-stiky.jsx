@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 function NavBarStiky() {
   const [open, setOpen] = useState(false);
 
-  // === AQUÍ FALTA ESTA FUNCIÓN, AGRÉGALA ===
+ 
   const cerrarMenu = () => {
     setOpen(false);
   };

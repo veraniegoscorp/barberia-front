@@ -2,7 +2,7 @@
   background-color: #111;
   color: #fff;
   padding: 40px 20px 20px 20px;
-  border-top: 3px solid #bc9654; /* Línea dorada superior */
+  border-top: 3px solid #bc9654; 
   font-family: sans-serif;
 }
 
@@ -14,7 +14,7 @@
   margin: 0 auto;
 }
 
-/* Distribución en horizontal para pantallas grandes (PC / 1920px) */
+
 @media (min-width: 768px) {
   .footer-content {
     flex-direction: row;
@@ -38,7 +38,7 @@
   font-size: 0.95rem;
 }
 
-/* Estilos del Acordeón */
+
 .footer-acordeon {
   display: flex;
   flex-direction: column;

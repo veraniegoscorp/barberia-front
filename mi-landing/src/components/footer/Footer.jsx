@@ -2,13 +2,11 @@ import React, { useState } from "react";
 import "./Footer.css";
 
 function Footer() {
-  // Estado para abrir y cerrar el acordeón de reseñas
   const [resenasAbierto, setResenasAbierto] = useState(false);
 
   return (
     <footer className="footer-container">
       <div className="footer-content">
-        {/* Información básica de la Barbería */}
         <div className="footer-info">
           <h2>Barbería Deluxe</h2>
           <p>📍 Dirección: Av. Recoleta, Santiago, Chile</p>
@@ -16,7 +14,6 @@ function Footer() {
           <p>⏰ Horarios: Lunes a Sábado: 10:00 - 20:00</p>
         </div>
 
-        {/* === ACORDEÓN DE RESEÑAS FUNCIONAL === */}
         <div className="footer-acordeon">
           <button 
             className="acordeon-btn" 
@@ -25,7 +22,6 @@ function Footer() {
             ¿Qué dicen nuestros clientes? {resenasAbierto ? "▲" : "▼"}
           </button>
           
-          {/* Si el estado es verdadero, se despliega el panel */}
           {resenasAbierto && (
             <div className="acordeon-content">
               <div className="resena-card">

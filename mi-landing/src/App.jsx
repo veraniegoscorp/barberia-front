@@ -10,10 +10,8 @@ function App() {
   return (
     <Router>
       <NavBarStiky />
-      
       <main>
         <Routes>
-          {/* Ruta principal: Muestra el Home (Hero + tus nuevas Tarjetas de Servicios) */}
           <Route path="/" element={
             <>
               <Hero />

@@ -1,11 +1,11 @@
 .galeria-section {
-  background-color: #1a1a1a; /* Fondo oscuro que combina con el Hero */
+  background-color: #1a1a1a; 
   padding: 60px 20px;
   text-align: center;
 }
 
 .galeria-titulo {
-  color: #bc9654; /* Dorado institucional */
+  color: #bc9654; 
   font-family: 'Arial', sans-serif;
   font-size: 2rem;
   text-transform: uppercase;
@@ -13,7 +13,7 @@
   margin-bottom: 40px;
 }
 
-/* El truco de CSS Grid responsivo automático */
+
 .galeria-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -27,7 +27,7 @@
   overflow: hidden;
   border-radius: 8px;
   border: 1px solid #333;
-  aspect-ratio: 1 / 1; /* Hace que las fotos sean perfectamente cuadradas */
+  aspect-ratio: 1 / 1; 
   cursor: pointer;
 }
 
@@ -38,12 +38,12 @@
   transition: transform 0.5s ease;
 }
 
-/* Efecto hover: Al pasar el mouse, la foto se agranda un poquito */
+
 .galeria-item:hover .galeria-img {
   transform: scale(1.1);
 }
 
-/* Capa oscura encima de la foto con el nombre del corte */
+
 .galeria-overlay {
   position: absolute;
   top: 0;
